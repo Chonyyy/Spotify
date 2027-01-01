@@ -87,8 +87,6 @@ Hay más ejemplos en `distribufy/testing/testing_commands.md`.
 
 Es un prototipo con fines educativos.
 
-- Las búsquedas por título, artista y género fallan cuando hay más de un nodo de música.
-- Cada nodo usa mucha CPU mientras espera, por un bucle vacío en `server.py`.
 - Los archivos `docker-compose` están desactualizados. Usa los comandos de arriba.
 - No hay autenticación ni cifrado.
 
