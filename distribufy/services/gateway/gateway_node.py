@@ -377,7 +377,7 @@ class Gateway(ChordNode):
             while subordinate.id == self.leader.id:
                 subordinate = random.choice(list(self.gateway_nodes.values()))
 
-            return subordinate.get_song_by_artist()
+            return subordinate.get_songs_by_artist(data_artist)
         else:
             music_node = self.known_nodes['music_service']
             return music_node.get_songs_by_artist(data_artist)
@@ -391,7 +391,7 @@ class Gateway(ChordNode):
             while subordinate.id == self.leader.id:
                 subordinate = random.choice(list(self.gateway_nodes.values()))
 
-            return subordinate.get_songs_by_genre()
+            return subordinate.get_songs_by_genre(data_genre)
         else:
             music_node = self.known_nodes['music_service']
             return music_node.get_songs_by_genre(data_genre)

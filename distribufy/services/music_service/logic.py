@@ -42,7 +42,7 @@ class MusicNode(ChordNode):
                 logger.debug(song)
                 if song != None:
                     return song
-                next_node = next_node.succ
+                next_node = next_node.succ()
             except:
                 logger.error(f'Error: Error getting songs from node in ip {next_node.ip}')
         return song
@@ -104,7 +104,7 @@ class MusicNode(ChordNode):
                 songs = next_node.songs_title_node(data_title)
                 logger.debug(songs)
                 all_songs_by_artist.extend(songs)#TODO: Verify songs with same id arent being added
-                next_node = next_node.succ
+                next_node = next_node.succ()
             except:
                 logger.error(f'Error: Error getting songs from node in ip {next_node.ip}')
         return all_songs_by_artist
@@ -123,7 +123,7 @@ class MusicNode(ChordNode):
                 songs = next_node.songs_artist_node(data_artist)
                 logger.debug(songs)
                 all_songs_by_artist.extend(songs)#TODO: Verify songs with same id arent being added
-                next_node = next_node.succ
+                next_node = next_node.succ()
             except:
                 logger.error(f'Error: Error getting songs from node in ip {next_node.ip}')
         return all_songs_by_artist
@@ -141,7 +141,7 @@ class MusicNode(ChordNode):
                 songs = next_node.songs_genre_node(data_genre)
                 logger.debug(songs)
                 all_songs_by_genre.extend(songs)#TODO: Verify songs with same id arent being added
-                next_node = next_node.succ
+                next_node = next_node.succ()
             except:
                 logger.error(f'Error: Error getting songs from node in ip {next_node.ip}')
         return all_songs_by_genre

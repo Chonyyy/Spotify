@@ -284,7 +284,7 @@ class ChordNodeRequestHandler(BaseHTTPRequestHandler):
         self.send_header("Access-Control-Allow-Origin", "*")
         self.end_headers()
         
-        if response:
+        if response or isinstance(response, list):
             if isinstance(response, dict):
                 if origin:
                     print('response as dict')
