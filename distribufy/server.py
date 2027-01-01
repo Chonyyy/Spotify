@@ -3,6 +3,7 @@ from services.music_service.logic import MusicNode
 from services.common.chord_node import ChordNode
 from services.storage_service.storage_node import StorageNode
 import logging
+import time
 
 logger = logging.getLogger("__main__")
 
@@ -37,4 +38,4 @@ def start_server(ip, role, db, sec_succ_db, succ_db):
         raise Exception("Incorrect Role")
 
     while True:
-        pass
+        time.sleep(1)
